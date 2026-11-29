@@ -9,6 +9,7 @@ server.listen(5)
 connection,address = server.accept()
 
 print ("Client connecte : " , address)
-
+data = connection.recv(1024)
+print("Received:",data)
 input("Appuyez sur Entree pour terminer...")
 
